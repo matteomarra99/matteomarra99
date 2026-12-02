@@ -1,7 +1,7 @@
 <h1 align="center">Ciao 👋, sono Matteo Marraffa</h1>
 
 <p align="center">
-🎓 Laureato in Informatica &nbsp;|&nbsp; 🔐 In formazione su Cybersecurity (TryHackMe - completamento SAL1) &nbsp;|&nbsp; 🐧 Linux/Kali user
+🎓 Laureato in Informatica &nbsp;|&nbsp; 🔐 In formazione su Cybersecurity  &nbsp;|&nbsp; 🐧 Linux/Kali user
 </p>
 
 <p align="center">
