@@ -34,7 +34,7 @@
 ## 🧠 Su di me
 
 - 🎓 Laureato in Informatica
-- 🛡️ Attualmente sto completando il percorso **SAL1 su TryHackMe** (cybersecurity)
+- 🛡️ Attualmente sto completando il percorso **SAL1 su TryHackMe e Google CyberSecurity** (cybersecurity)
 - 💻 Uso quotidianamente **C, C++, Python, JavaScript** e **Visual Studio Code**
 - 🐧 A mio agio con i **comandi Linux**, in particolare su **Kali Linux**
 - 🔍 In esplorazione dei tool di cybersecurity presenti nella suite Kali (network scanning, packet analysis, penetration testing)
